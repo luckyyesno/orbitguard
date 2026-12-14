@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8">
+<title>OrbitGuard receipts</title>
+<style>body{font-family:system-ui;margin:2rem;background:#0b1020;color:#e8ecf8}
+table{border-collapse:collapse}td,th{border:1px solid #334;padding:.5rem .8rem}
+a{color:#8fd0ff}</style>
+<h1>OrbitGuard — agent payment receipts (Stellar testnet)</h1>
+<p>Agent wallet: <code>GCDRHNJS4AK3XIKOUCAZRC7Y7RFV3UI7F5HOL6EQID36CEGJPFQJPEGY</code></p>
+<p>Policy: per-tx cap 25 XLM ·
+daily cap 100 XLM · allowlist only ·
+invoice hash in tx memo · duplicates blocked</p>
+<table><tr><th>Invoice</th><th>Amount</th><th>Decision</th><th>Reason</th><th>Tx</th></tr>
+<tr><td>inv-2026-001</td><td>12.5 XLM</td><td>APPROVED</td><td>within policy</td><td><a href="https://stellar.expert/explorer/testnet/tx/68af5068ed60a11b0c5648c9bf7ef98693c01948d62f733f7d57ec09649ef7e1">68af5068ed60a11b…</a></td></tr><tr><td>inv-2026-002</td><td>80.0 XLM</td><td>DENIED</td><td>amount 80.0 XLM exceeds per-transaction cap 25 XLM</td><td>—</td></tr><tr><td>inv-2026-003</td><td>5.0 XLM</td><td>DENIED</td><td>destination is not on the owner allowlist</td><td>—</td></tr><tr><td>inv-2026-001</td><td>12.5 XLM</td><td>DENIED</td><td>invoice already paid (duplicate blocked)</td><td>—</td></tr></table>
